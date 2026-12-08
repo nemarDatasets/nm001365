@@ -1,0 +1,8 @@
+1.0.1 2026-12-08
+  - added README citation section.
+  - added conditional licence and ethics status section.
+  - added factual at-a-glance summary.
+  - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
+
+1.0.0 2026-12-08
+  - NEMAR BIDS conversion of A dataset of EEG and ECG recordings from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K). (DOI 10.5281/zenodo.17138539): 1032 EDF recordings converted without altering the signals; subject labels assigned from the upstream codex (one recording per subject, task sleeponset).

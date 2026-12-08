@@ -1,0 +1,31 @@
+{
+  "Name": "A dataset of EEG and ECG recordings from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K).",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Nathan J. Stevenson",
+    "Kartik K. Iyer",
+    "James A. Roberts",
+    "Eero Ahtola",
+    "Leena Lauronen",
+    "Sampsa Vanhatalo"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.17138539",
+      "URL": "https://doi.org/10.5281/zenodo.17138539"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-026-07356-3",
+    "https://doi.org/10.5281/zenodo.17138539",
+    "https://doi.org/10.1016/j.bspc.2025.108234",
+    "https://doi.org/10.1016/j.ebiom.2024.105061"
+  ],
+  "EthicsApprovals": [
+    "Data collection was approved by the Institutional Research Review Board at Helsinki and the New Children’s Hospital (HUS/244/2021), including waiver of consent due to secondary use (science) of retrospectively collected data that was initially collected as standard of care."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

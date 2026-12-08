@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "Sequential subject label assigned in sorted upstream filename order from the upstream codex (one label per child; the filename-to-label map is not part of this deposit)"
+  }
+}

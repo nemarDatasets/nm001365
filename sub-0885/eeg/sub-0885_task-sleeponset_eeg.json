@@ -1,0 +1,19 @@
+{
+  "TaskName": "Onset of N2 sleep",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 250.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 878.996,
+  "RecordingType": "continuous",
+  "EEGReference": "n/a",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 19,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Each recording is a 15-minute EEG and ECG segment extracted from a longer clinical recording, spanning 5 minutes before to 10 minutes after the onset of N2 sleep, defined by the first occurrence of sleep spindles or K-complexes in the EEG according to AASM guidelines (Scientific Data paper, Methods: Data acquisition)."
+}
