@@ -4,12 +4,8 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Nathan J. Stevenson",
-    "Kartik K. Iyer",
-    "James A. Roberts",
-    "Eero Ahtola",
-    "Leena Lauronen",
-    "Sampsa Vanhatalo"
+    "QIMR Berghofer Medical Research Institute",
+    "Helsinki University Hospital"
   ],
   "SourceDatasets": [
     {
@@ -26,6 +22,6 @@
   "EthicsApprovals": [
     "Data collection was approved by the Institutional Research Review Board at Helsinki and the New Children’s Hospital (HUS/244/2021), including waiver of consent due to secondary use (science) of retrospectively collected data that was initially collected as standard of care."
   ],
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
 }

@@ -16,7 +16,7 @@ Nathan J. Stevenson, Kartik K. Iyer, James A. Roberts, Eero Ahtola, Leena Lauron
 Upstream record: A dataset of EEG and ECG recordings from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K)., https://doi.org/10.5281/zenodo.17138539 (CC-BY-4.0), retrieved 2026-12-08. This DOI is the converted Zenodo version (record 17138539); the concept DOI is not cited as the source.
 Associated publication: https://doi.org/10.1038/s41597-026-07356-3 (Scientific Data data descriptor for this release).
 
-The Zenodo record lists QIMR Berghofer Medical Research Institute and Helsinki University Hospital as its creators (organisations). The `Authors` field of this deposit lists the six authors of the associated publication, the people named for this dataset, in publication order. Cite the upstream release and the publication above.
+The Zenodo record lists QIMR Berghofer Medical Research Institute and Helsinki University Hospital as its creators (organisations), in that order. The `Authors` field of this deposit lists those two record creators in record order. The six authors of the associated publication are the article authors and are named in the Citation and contact section above. Cite the upstream release and the publication above.
 
 ## What was converted
 
