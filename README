@@ -9,7 +9,7 @@ This BIDS dataset contains 1031 recordings (1031 EDF) from 1031 subject labels (
 
 ## Citation and contact
 
-Nathan J. Stevenson, Kartik K. Iyer, James A. Roberts, Eero Ahtola, Leena Lauronen, Sampsa Vanhatalo. "A dataset of EEG and ECG recordings from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K).". https://doi.org/10.5281/zenodo.17138539. This deposit is a signal-identical BIDS conversion of that release.
+Nathan J. Stevenson, Kartik K. Iyer, James A. Roberts, Eero Ahtola, Leena Lauronen, Sampsa Vanhatalo. "A dataset of EEG and ECG recordings from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K).". https://doi.org/10.5281/zenodo.17138539. This deposit is a BIDS conversion of that release preserving all 16-bit EDF signal samples.
 
 ## Source
 
@@ -35,6 +35,10 @@ The Zenodo record lists QIMR Berghofer Medical Research Institute and Helsinki U
 
 - Verified against the exact upstream release (Zenodo record 17138539, `edf_files.zip` and `anon_codex_age_sex.csv`): the archive contains 1032 EDF files with 1032 distinct file names and 1032 codex rows, but two of those files have identical size and identical CRC-32 in the ZIP directory, and after conversion they produced the same recording checksum (1032 EDF paths, 1031 distinct checksums). The two codex rows carry the same quantized age and sex. This is therefore an upstream duplication (the same recording deposited under two anonymous file codes), not a conversion or subject-mapping error.
 - Because one recording must not be listed as two subjects, only the first of the two files in sorted upstream filename order was converted (it keeps its sorted-order label); the second copy was left out, so label `sub-0805` is unused and the deposit has 1031 subjects, 1031 recordings and 257.2 h (measured from the file headers). The paper's count of 1032 recordings from 1032 subjects is quoted as upstream context only. No participant-level values are reproduced here.
+
+## Quality-control derivatives
+
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control summary (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation under the same CC-BY-4.0 licence; it is not part of the upstream Zenodo archive.
 
 ## Licence and ethics
 

@@ -1,3 +1,6 @@
+1.0.4 2026-12-11
+  - Pin Zenodo release Version "17138539" in SourceDatasets, add 4-file derivatives/neuralreport/ quality-control summary tracked in regular Git via .gitattributes (keeping 1,031 referenced EDF objects 1:1 with archive storage), and refine conversion wording in README/CHANGES.
+
 1.0.3 2026-12-11
   - Removed one recording (label sub-0805) that is a byte-identical duplicate of another upstream file in Zenodo record 17138539 (1032 EDF files, 1031 distinct recordings); the deposit now has 1031 subjects and 1031 recordings (257.2 h), each with a distinct recording checksum. README documents the upstream duplication. The removed files are quarantined, not deleted.
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
@@ -13,4 +16,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-08
-  - NEMAR BIDS conversion of A dataset of EEG and ECG recordings from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K). (DOI 10.5281/zenodo.17138539): 1032 EDF recordings converted without altering the signals; subject labels assigned from the upstream codex (one recording per subject, task sleeponset).
+  - NEMAR BIDS conversion of A dataset of EEG and ECG recordings from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K). (DOI 10.5281/zenodo.17138539): 1032 EDF recordings converted preserving all 16-bit EDF sample values; subject labels assigned from the upstream codex (one recording per subject, task sleeponset).
