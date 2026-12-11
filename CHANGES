@@ -1,3 +1,7 @@
+1.0.3 2026-12-11
+  - Removed one recording (label sub-0805) that is a byte-identical duplicate of another upstream file in Zenodo record 17138539 (1032 EDF files, 1031 distinct recordings); the deposit now has 1031 subjects and 1031 recordings (257.2 h), each with a distinct recording checksum. README documents the upstream duplication. The removed files are quarantined, not deleted.
+  - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
+
 1.0.2 2026-12-08
   - Corrected Authors in dataset_description.json to the two creators of Zenodo record 17138539 (QIMR Berghofer Medical Research Institute; Helsinki University Hospital) in record order; the associated publication authors remain listed in the README citation.
   - Version in dataset_description.json set to 1.0.2 (was 1.0.1).

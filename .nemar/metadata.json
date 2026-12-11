@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A dataset of EEG and ECG recordings from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K).",
-  "description": "This dataset contains EEG and ECG recordings from 1032 children, from infancy (2 months) to adolescence (16 years), each a roughly 15-minute excerpt around the onset of N2 NREM sleep. Recordings were made clinically at Helsinki University Hospital between 2011 and 2016. All children had a normal clinical EEG report and typical neurodevelopment confirmed by medical-record review. The data are provided as a signal-identical BIDS conversion of the original Zenodo release.",
+  "description": "This dataset contains EEG and ECG recordings (1031 distinct recordings; the upstream archive of 1032 files contains one byte-identical duplicate), from infancy (2 months) to adolescence (16 years), each a roughly 15-minute excerpt around the onset of N2 NREM sleep. Recordings were made clinically at Helsinki University Hospital between 2011 and 2016. All children had a normal clinical EEG report and typical neurodevelopment confirmed by medical-record review. The data are provided as a signal-identical BIDS conversion of the original Zenodo release.",
   "methods_description": "Each recording is a 15-minute segment extending from 5 minutes before to 10 minutes after N2 sleep onset. Onset was defined by the first sleep spindles or K-complexes according to AASM guidelines. Data were acquired with a Waveguard cap and a NicoletOne system, using 19 standard 10-20 EEG electrodes and one chest ECG channel at 250 Hz in a referential montage. Signals were not filtered or resampled during BIDS conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
@@ -82,7 +82,7 @@
     "eeg"
   ],
   "sizes": [
-    "8.63 GB (1032 files)"
+    "8.63 GB (1031 files)"
   ],
   "formats": [
     ".edf",
