@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A dataset of EEG and ECG recordings from infancy to adolescence at the onset of NREM sleep (Helsinki Kids 1K - HK1K).",
-  "description": "This dataset contains EEG and ECG excerpts of about 15 minutes around the onset of N2 (NREM) sleep. They come from 1031 distinct clinical recordings of children with normal clinical EEG reports and typical neurodevelopment, aged roughly 2 months to 16 years. The recordings were made at Helsinki University Hospital between 2011 and 2016. This BIDS conversion of the Zenodo release (Helsinki Kids 1K, HK1K) supports studies of brain and cardiac development across childhood.",
-  "methods_description": "Recordings were collected clinically with a Waveguard cap and a NicoletOne system. Each has 19 standard 10-20 EEG electrodes plus a chest ECG channel, sampled at 250 Hz in a referential montage. Each segment spans 5 minutes before to 10 minutes after N2 sleep onset, defined by the first sleep spindles or K-complexes according to AASM guidelines. EDF samples were copied without filtering or resampling.",
+  "description": "This dataset contains EEG and ECG recordings from 1031 distinct clinical recordings of children, from infancy (2 months) to adolescence (16 years). Each recording is a roughly 15-minute excerpt around the onset of N2 (NREM) sleep. All children had a normal clinical EEG report and typical neurodevelopment confirmed by medical-record review. The recordings were made at Helsinki University Hospital between 2011 and 2016 and are provided as a BIDS conversion of the Zenodo release.",
+  "methods_description": "Clinical recordings were acquired with a NicoletOne system and a Waveguard cap, using 19 standard 10-20 EEG electrodes plus a chest ECG channel, sampled at 250 Hz in a referential montage. Each 15-minute segment spans 5 minutes before to 10 minutes after N2 sleep onset. Onset was defined by the first sleep spindles or K-complexes according to AASM guidelines. EDF signal samples were converted to BIDS without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,16 +30,21 @@
       "term": "ECG"
     },
     {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
       "term": "NREM sleep"
     },
     {
-      "term": "pediatric development"
+      "term": "pediatric"
+    },
+    {
+      "term": "brain development"
     },
     {
       "term": "sleep onset"
-    },
-    {
-      "term": "infancy to adolescence"
     }
   ],
   "related_identifiers": [
@@ -84,9 +89,11 @@
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "13ce0b7361286a3ba8503b6bb70a1e94b5bc5a5694d64f5bc8f5649431522597"
+  "source_hash": "df6e1ad85289b2421527d4f244cc9d502a9b3b96bcaf1a15fbefba06c4234a1e"
 }
