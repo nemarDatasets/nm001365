@@ -24,5 +24,6 @@
     "Data collection was approved by the Institutional Research Review Board at Helsinki and the New Children’s Hospital (HUS/244/2021), including waiver of consent due to secondary use (science) of retrospectively collected data that was initially collected as standard of care."
   ],
   "Version": "1.0.4",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "DatasetDOI": "10.82901/nemar.nm001365"
 }
